@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA unemployment_analytic_file
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote unemployment_analytic_file (15 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 1: What is the mean value for the US unemployment rates by counties in 2015?.
+NOTE: Option TITLE2 changed to Rationale: This would help provide insights on the US unemployment rates per counties in 2015.
+NOTE: Option FOOTNOTE1 changed to Based on the above output, the mean which is the average of all unemployment rates in the US in 2015 is 5.47%. In other words, there are 5.47% of civilian labor force are not being employed during this period..
+NOTE: Option FOOTNOTE2 changed to The lowest minimum rate is 1.70% and the highest rate is 23.50% so we can conclude there is a very huge difference in term of unemploymentrates among counties in 2015. By that, we also see that the unemployment is not equally distributed among the districts..
+NOTE: Option FOOTNOTE3 changed to The unemployment statistics can be seen as an indicator for the following data analysis steps which might help provide insights of the unemployment ratesby states.
+NOTE: PROC MEANS
+NOTE: Output dataset unemployment_analytic_file_temp has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question 2: What are the top twenty counties with the highest mean values of "Median_Household_2015_Income"?.
+NOTE: Option TITLE2 changed to Rationale: This would help identify the top 20 richest counties in the US..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, we are able to identify the top 20 richest county in the country in case job seekers are looking for a new place for job relocation while still maintaining their household income..
+NOTE: Option FOOTNOTE2 changed to Based on the above output, we are also able to identify most richest counties in term of median house income in 2015 are mostly located in East Coast..
+NOTE: Option FOOTNOTE3 changed to Further analysis to look for geographic patterns is clearly indicated, given such high mean household income in West Coast are only located in Bay Area, California..
+NOTE: PROC MEANS
+NOTE: Output dataset Unemployment_analytic_file_temp has 16 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=Unemployment_analytic_file_temp
+
+NOTE: PROC PRINT completed: 16 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question 3: What is the distribution of all counties that have unemployment rate in 2016 less than 5.46% and the median househould income greater than $100,000?.
+NOTE: Option TITLE2 changed to Rationale: This would help job seekers look for any counties that have lower unemployement rates in 2016 and median household income higher than $100,000.
+NOTE: Option FOOTNOTE1 changed to Based on the above output, there are only 12 counties in 2016 met conditions where the unemployement rate is less than the national unemployment rate mean and the medidan household income is higher than $100,000.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

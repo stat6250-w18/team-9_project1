@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_xy",
+  "source_file": "STAT6250-01_w18-team-9_project1_data_analysis_by_XY.sas",
+  "source_blob_sha": "ccd77df98ef4b7f1b26a15d695ef8c49b818fb1a",
+  "source_commit": "8c924dca58d23f47140d57050b76a9ec509297db",
+  "notes": "Teammate XY's research-question analysis: PROC MEANS descriptive stats, PROC SORT + PROC PRINT top counties by median household income, and a cross-tabulated PROC FREQ of Median_Household_2015_Income by Unemployment_2015_rate using the team's custom PROC FORMAT quartile bins. Original starts with X cd + %include of the data-preparation file (which defines the format bins); inlined the same PROC FORMAT block plus a 15-row fabricated dataset (no %include, self-contained bundle). All PROC MEANS/SORT/PRINT/FREQ logic, titles, and footnotes kept unmodified."
+}

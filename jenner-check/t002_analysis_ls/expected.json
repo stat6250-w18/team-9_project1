@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T22:25:00Z",
+  "_captured_run_id": "r_7c1b75351ed548bb9f2dc5bee249ed60",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote unemployment_analytic_file (15 rows, 9 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC SORT data=unemployment_analytic_file"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

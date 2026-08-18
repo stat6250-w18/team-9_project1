@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA unemployment_analytic_file
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote unemployment_analytic_file (15 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What is the basic information about the civilian_labor_force_2016 and the unemployment_rate_2016?.
+NOTE: Option TITLE2 changed to Rationale: This should help providing the basic number about these two column, which can compare with the specific area or state..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, the minimum of civilian labor force in 2016 is 92.0, the maximum is 5043254.0 and mean is 49662.4..
+NOTE: Option FOOTNOTE2 changed to Moreover, we can see that the minimum of unemployment rate in 2016 is 1.70%, the maximum is 23.5 and mean is 5.5%..
+NOTE: Option FOOTNOTE3 changed to Further analysis to look for the relationship between the civilian labor force and the unemployment rate..
+NOTE: PROC MEANS
+NOTE: Output dataset unemployment_analytic_file_temp has 5 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: What are the top twenty area with the highest values of "Unemployment_rate_2016"?.
+NOTE: Option TITLE2 changed to Rationale: This should help the government to identify the counties in the most need of improving employment level based upon Unemployment rate at the closest year..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, Imperial county in CA has the highest unemployment rate(2016) of 23.50%, and this is over the mean value about 18.00%..
+NOTE: Option FOOTNOTE2 changed to Moreover, we can see that the range of the top twenty high level unemployment rate counties is 6.70%, which is 16.80-23.50%..
+NOTE: Option FOOTNOTE3 changed to Further analysis to look for the reason of the high unemployment rate counties, such as location or the relationship between the unemployment rate and number..
+NOTE: PROC SORT data=unemployment_analytic_file
+
+NOTE: Read 15 rows from unemployment_analytic_file.
+NOTE: Wrote unemployment_analytic_file_temp1 (15 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=unemployment_analytic_file_temp1
+
+NOTE: PROC PRINT completed: 15 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: What are the range of the unemployment rate at 2016 for each state?.
+NOTE: Option TITLE2 changed to Rationale: This should help the government to identify the difference of unemployment rate(2016) in each state, which may deal with the unemployment issue in specific place..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, CA has the biggest range of unemployment rate(2016) of 20.50%, which show big difference of unemployment issue between the differnent area in CA..
+NOTE: Option FOOTNOTE2 changed to Moreover, we can see that the states which have many N obs(>20), their range always equal or larger than 3.0%..
+NOTE: Option FOOTNOTE3 changed to Further analysis to look for the reason of the high unemployment rate, why the same state will have a big difference of unemployment rate, such location, education and race..
+NOTE: PROC MEANS
+NOTE: Output dataset unemployment_analytic_file_temp has 39 observations and 5 variables.
+NOTE: PROC MEANS statement used.

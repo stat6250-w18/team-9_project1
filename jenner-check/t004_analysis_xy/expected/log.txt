@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Median_Household_2015_Income_bins defined (4 ranges).
+NOTE: FORMAT Unemployment_2015_rate_bins defined (4 ranges).
+NOTE: DATA unemployment_analytic_file
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote unemployment_analytic_file (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question1: What is the mean value for unempolyment and median household income in the US in 2015?.
+NOTE: Option TITLE2 changed to Rationale: This should help provide basic information on unemployment and household income status..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, the average value for unemployment in the U.S. in 2015 is 5.74, meaning 5.74% of the total labor force is not being employed..
+NOTE: Option FOOTNOTE2 changed to Moreover, we can see that the average median household income in the U.S. in 2015 is 48724.97 dollars..
+NOTE: Option FOOTNOTE3 changed to The income and emplpoyment statistics will be an indicator for the following data analysis steps, it is meaningful to look at into states statistics..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question2: What are the top 10 states with the highest median household income in 2015, and also what are their unemployment rate?.
+NOTE: Option TITLE2 changed to Rationale: This should compare the states of economic well being and unemployment status ..
+NOTE: Option FOOTNOTE1 changed to Based on the output, DC has the highest median household income, which is almost 1.5 times of national average rate..
+NOTE: Option FOOTNOTE2 changed to When we compare the unemployment rate states with top ten highest state median household income, we found DC, NJ and AK has much higher unemployment than national average..
+NOTE: Option FOOTNOTE3 changed to Surprisingly, AK is the only state with both high unemployment rate(1.63 times national average) and high median household income(1.25 times of national average)..
+NOTE: PROC SORT data=unemployment_analytic_file
+
+NOTE: Read 15 rows from unemployment_analytic_file.
+NOTE: Wrote unemployment_analytic_file_temp (15 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=unemployment_analytic_file_temp
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: Option TITLE changed to Research Question3: Can "Unemployment Rate" be used to predict "Median household income"?.
+NOTE: Option TITLE2 changed to Rationale: This would help determine whether outreach based upon high unemployment rate should be provided to increase household income. E.g., if unemployment is highly correlated with median household income, then areas with lower unemployment rate tend to have higher median household income..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, there's no clear inferential pattern for predictingthe unemployment rate from the median household income since cell counts don't tend to follow trends for increasing or decreasing consistently..
+NOTE: Option FOOTNOTE2 changed to However, this is an incredibly course analysis since only quartiles are used, so a follow-up analysis using a more sensitive instrument (like beta regression) might find useful correlations..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
