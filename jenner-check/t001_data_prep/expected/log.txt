@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Median_Household_2015_Income_bins defined (4 ranges).
+NOTE: FORMAT Unemployment_2015_rate_bins defined (4 ranges).
+NOTE: DATA Unemployment_raw
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote Unemployment_raw (15 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Unemployment_raw
+
+NOTE: Read 15 rows from Unemployment_raw.
+NOTE: Wrote _null_ (15 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA unemployment_analytic_file
+
+
+NOTE: Read 15 rows from Unemployment_raw.
+NOTE: Wrote unemployment_analytic_file (15 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset unemployment_analytic_file_temp has 13 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=unemployment_analytic_file_temp
+
+NOTE: Read 13 rows from unemployment_analytic_file_temp.
+NOTE: Wrote unemployment_analytic_file_temp (13 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Unemployment_analytic_file
+
+NOTE: Read 15 rows from Unemployment_analytic_file.
+NOTE: Wrote Unemployment_analytic_file_temp1 (15 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Unemployment_analytic_file_temp
+
+NOTE: Read 13 rows from Unemployment_analytic_file_temp.
+NOTE: Wrote Unemployment_analytic_file_temp (13 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=unemployment_analytic_file_temp1
+
+NOTE: PROC PRINT completed: 15 observations printed, 12 variables

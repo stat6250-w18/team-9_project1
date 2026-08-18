@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T22:35:00Z",
+  "_captured_run_id": "r_7f472ebc2d7940b28dc2b1a68e17e7bf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT Median_Household_2015_Income_bins defined (4 ranges).",
+    "NOTE: FORMAT Unemployment_2015_rate_bins defined (4 ranges).",
+    "NOTE: Wrote unemployment_analytic_file (15 rows, 5 columns).",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

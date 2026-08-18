@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_tt",
+  "source_file": "STAT6250-01_w18-team-9_project1_data_analysis_by_TT.sas",
+  "source_blob_sha": "d3e7d15a2333b1ff94249015b2dc10966b7de313",
+  "source_commit": "8c924dca58d23f47140d57050b76a9ec509297db",
+  "notes": "Teammate TT's research-question analysis: PROC MEANS descriptive stats of Unemployment_rate_2016, PROC MEANS/PROC PRINT top-20 counties by median household income, and PROC FREQ one-way frequency of unemployment rate under a WHERE filter. Original starts with X cd + %include of the team's data-preparation file; replaced with an inline 15-row fabricated dataset (no %include, self-contained bundle). Lowered the PROC FREQ WHERE threshold on Median_Household_2015_Income from >100000 to >50000 so the filter returns matching rows against the smaller mock sample -- everything else (PROC MEANS/PRINT/FREQ logic, titles, footnotes) kept unmodified."
+}

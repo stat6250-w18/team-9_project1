@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_ls",
+  "source_file": "STAT6250-01_w18-team-9_project1_data_analysis_by_LS.sas",
+  "source_blob_sha": "c48391763a6b8ac417ba3f31fda071bf0f565542",
+  "source_commit": "8c924dca58d23f47140d57050b76a9ec509297db",
+  "notes": "Teammate LS's research-question analysis: PROC MEANS five-number summary of civilian_labor_force_2016/unemployment_rate_2016, PROC SORT descending + PROC PRINT top-20 counties by unemployment rate, and PROC MEANS max/min/range by state. Original starts with X cd + %include of the team's data-preparation file; replaced with an inline 15-row fabricated dataset matching the same schema (no %include, self-contained bundle). All PROC MEANS/SORT/PRINT logic, titles, and footnotes kept unmodified from the original."
+}

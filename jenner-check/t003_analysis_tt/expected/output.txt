@@ -1,0 +1,59 @@
+             Research Question 1: What is the mean value for the US unemployment rates by counties in 2015?
+             Rationale: This would help provide insights on the US unemployment rates per counties in 2015
+
+                                                  The MEANS Procedure
+
+ Variable                      Minimum   Lower Quartile           Mean   Upper Quartile        Maximum
+ -----------------------------------------------------------------------------------------------------
+ Unemployment_rate_2016      2.9000000        3.6000000      4.4600000        5.5000000      6.8000000
+ -----------------------------------------------------------------------------------------------------
+
+
+Based on the above output, the mean which is the average of all unemployment rates in the US in 2015 is 5.47%. In other words, there are 5.47% of civilian labor force are not being employed during this period.
+The lowest minimum rate is 1.70% and the highest rate is 23.50% so we can conclude there is a very huge difference in term of unemploymentrates among counties in 2015. By that, we also see that the unemployment is not equally distributed among the districts.
+The unemployment statistics can be seen as an indicator for the following data analysis steps which might help provide insights of the unemployment ratesby states
+ Research Question 2: What are the top twenty counties with the highest mean values of "Median_Household_2015_Income"?
+                       Rationale: This would help identify the top 20 richest counties in the US.
+
+
+             Area_name  Median_Household_2015_Income
+----------------------  ----------------------------
+                                    56664.9333333333
+Autauga County, AL                             55317
+Baldwin County, AL                             52735
+Barbour County, AL                             32964
+Cook County, IL                                58234
+Denver County, CO                              53637
+Harris County, TX                              55910
+King County, WA                                78123
+Los Angeles County, CA                         61015
+Maricopa County, AZ                            56731
+Miami-Dade County, FL                          46338
+Milwaukee County, WI                           44988
+New York County, NY                            82459
+Oklahoma County, OK                            46012
+Polk County, IA                                58982
+San Diego County, CA                           66529
+
+
+Based on the above output, we are able to identify the top 20 richest county in the country in case job seekers are looking for a new place for job relocation while still maintaining their household income.
+Based on the above output, we are also able to identify most richest counties in term of median house income in 2015 are mostly located in East Coast.
+Further analysis to look for geographic patterns is clearly indicated, given such high mean household income in West Coast are only located in Bay Area, California.
+Research Question 3: What is the distribution of all counties that have unemployment rate in 2016 less than 5.46% and the median househould income greater than $100,000?
+Rationale: This would help job seekers look for any counties that have lower unemployement rates in 2016 and median household income higher than $100,000
+
+                                                   The FREQ Procedure
+
+                                                    Cumulative    Cumulative
+Unemployment_rate_2016    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+2.9                               1     12.50            1        12.50
+3.1                               1     12.50            2        25.00
+3.5                               1     12.50            3        37.50
+3.6                               1     12.50            4        50.00
+4.1                               1     12.50            5        62.50
+4.5                               1     12.50            6        75.00
+4.8                               1     12.50            7        87.50
+5.2                               1     12.50            8       100.00
+
+Based on the above output, there are only 12 counties in 2016 met conditions where the unemployement rate is less than the national unemployment rate mean and the medidan household income is higher than $100,000

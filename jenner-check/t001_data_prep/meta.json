@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-01_w18-team-9_project1_data_preparation.sas",
+  "source_blob_sha": "dea530736cdd48ca2e1a52a8abc8a002adaaffcb",
+  "source_commit": "8c924dca58d23f47140d57050b76a9ec509297db",
+  "notes": "Builds unemployment_analytic_file from the USDA ERS county-level Unemployment.xls dataset (2007-2016 labor force + 2015 median household income by FIPS county). Original loads the real xls over the wire via PROC HTTP + PROC IMPORT; substituted a 15-row inline DATALINES sample matching the verified real schema (confirmed against the shipped Unemployment.xls: FIPS_Code, State, Area_name, labor-force/unemployment/income columns), fabricated values. Kept PROC FORMAT, PROC SORT nodupkey, KEEP/RETAIN analytic DATA step, and PROC MEANS/PROC SORT logic unmodified. Added Unemployment_2015_rate to KEEP/RETAIN (needed by the by_XY analysis bundle) and switched fixed-width datalines input to pipe-delimited to handle comma-containing county names correctly."
+}

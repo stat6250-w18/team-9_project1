@@ -1,0 +1,62 @@
+       Research Question1: What is the mean value for unempolyment and median household income in the US in 2015?
+           Rationale: This should help provide basic information on unemployment and household income status.
+
+                                                  The MEANS Procedure
+
+ Variable                               Minimum   Lower Quartile              Mean   Upper Quartile           Maximum
+ --------------------------------------------------------------------------------------------------------------------
+ Median_Household_2015_Income     32964.0000000    46338.0000000     56664.9333333    61015.0000000     82459.0000000
+ Unemployment_2015_rate               3.0000000        3.8000000         4.6666667        5.7000000         7.1000000
+ --------------------------------------------------------------------------------------------------------------------
+
+
+Based on the above output, the average value for unemployment in the U.S. in 2015 is 5.74, meaning 5.74% of the total labor force is not being employed.
+Moreover, we can see that the average median household income in the U.S. in 2015 is 48724.97 dollars.
+The income and emplpoyment statistics will be an indicator for the following data analysis steps, it is meaningful to look at into states statistics.
+Research Question2: What are the top 10 states with the highest median household income in 2015, and also what are their unemployment rate?
+               Rationale: This should compare the states of economic well being and unemployment status .
+
+
+State  Median_Household_2015_Income  Unemployment_2015_rate
+-----  ----------------------------  ----------------------
+NY                            82459                     3.3
+WA                            78123                       3
+CA                            66529                     4.6
+CA                            61015                       6
+IA                            58982                     3.7
+IL                            58234                     5.4
+AZ                            56731                     4.3
+TX                            55910                       5
+AL                            55317                     4.1
+CO                            53637                     3.8
+
+... 5 more observations (showing 10 of 15)
+
+
+Based on the output, DC has the highest median household income, which is almost 1.5 times of national average rate.
+When we compare the unemployment rate states with top ten highest state median household income, we found DC, NJ and AK has much higher unemployment than national average.
+Surprisingly, AK is the only state with both high unemployment rate(1.63 times national average) and high median household income(1.25 times of national average).
+               Research Question3: Can "Unemployment Rate" be used to predict "Median household income"?
+Rationale: This would help determine whether outreach based upon high unemployment rate should be provided to increase household income. E.g., if unemployment is highly correlated with median household income, then areas with lower unemployment rate tend to have higher median household income.
+
+                                                   The FREQ Procedure
+
+Table of Median_Household_2015_Income by Unemployment_2015_rate
+
+Frequency
+
+Median_Household_2015_Income |    Q1 UR  |    Q2 UR  |     Q3 UR |     Q4 UR |      Total
+-----------------------------+-----------+-----------+-----------+-----------+-----------
+Q1 Income                    |         0 |         0 |         0 |         1 |          1
+-----------------------------+-----------+-----------+-----------+-----------+-----------
+Q2 Income                    |         1 |         1 |         1 |         0 |          3
+-----------------------------+-----------+-----------+-----------+-----------+-----------
+Q3 Income                    |         1 |         1 |         0 |         0 |          2
+-----------------------------+-----------+-----------+-----------+-----------+-----------
+Q4 Income                    |         4 |         4 |         1 |         0 |          9
+-----------------------------+-----------+-----------+-----------+-----------+-----------
+Total                        |         6 |         6 |         2 |         1 |         15
+
+
+Based on the above output, there's no clear inferential pattern for predictingthe unemployment rate from the median household income since cell counts don't tend to follow trends for increasing or decreasing consistently.
+However, this is an incredibly course analysis since only quartiles are used, so a follow-up analysis using a more sensitive instrument (like beta regression) might find useful correlations.
